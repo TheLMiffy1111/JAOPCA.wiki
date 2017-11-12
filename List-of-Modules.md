@@ -74,7 +74,7 @@ Item Entries:
         "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless", "dust"],
         "properties": {
             "rarity": "uncommon",
-            "_comment0": "Note that this property is not read by JAOPCACustom"
+            "_comment0": "Note that this property is not read by JAOPCACustom",
             "item_class": "thelm.jaopca.singularities.ItemSingularityBase"
         }
     }
@@ -194,7 +194,7 @@ Item Entries:
     {
         "name": "dust",
         "type": "item",
-        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"],
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"]
     }
 ]
 ```
@@ -424,7 +424,7 @@ Item Entries:
             "sound_type": "metal",
             "full": false,
             "opaque": false,
-            "_comment0": "Note that this property is not read by JAOPCACustom"
+            "_comment0": "Note that this property is not read by JAOPCACustom",
             "block_class": "thelm.jaopca.additions.modules.ModuleFence$BlockFenceBase"
         }
     }
@@ -498,6 +498,44 @@ Item Entries:
 Added By: JAOPCA  
 Versions: 1.10.2, 1.12.2  
 Module Name: magneticraft  
+Item Entries (1.10.2):
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    [
+        {
+            "name": "crushedOre",
+            "type": "item"
+        },
+        {
+            "name": "pebbles",
+            "type": "item"
+        }
+    ]
+]
+```
+</p></details> 
+
+　  
+Item Entries (1.12.2):
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    [
+        {
+            "name": "rockyChunk",
+            "type": "item"
+        },
+        {
+            "name": "chunk",
+            "type": "item"
+        }
+    ]
+]
+```
+</p></details>
 
 ## Mekanism
 Added By: JAOPCA  
