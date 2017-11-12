@@ -1,8 +1,11 @@
-Blacklists are omitted.  
+The following list is a full list of modules known to JAOPCA. Each entry includes its origin, versions, name, dependencies, and the item entries it has. The item entries will be listed in JAOPCACustom format, with blacklist omitted.  
 ## AbyssalCraft
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: abyssalcraft  
+Item Entries:
+`{
+}`
 
 ## Applied Energistics
 Added By: JAOPCA  
