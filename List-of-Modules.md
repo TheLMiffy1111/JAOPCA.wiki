@@ -94,7 +94,20 @@ Item Entries:
     {
         "name": "block",
         "type": "block",
-        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless", "dust"]
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless", "dust"],
+        "properties": {
+            "hardness": {
+                "function": "constant",
+                "value": 5
+            },
+            "resistance": {
+                "function": "constant",
+                "value": 10
+            },
+            "material": "iron",
+            "sound_type": "metal",
+            "beacon_base": true
+        }
     }
 ]
 ```
@@ -398,6 +411,7 @@ Item Entries:
 Added By: JAOPCAAdditions  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: fence  
+Module Dependencies: Stick  
 Item Entries:
 <details><summary>Click to expand</summary><p>
 
@@ -542,32 +556,146 @@ Added By: JAOPCA
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: mekanism  
 Module Dependencies: Dust  
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    [
+        {
+            "name": "dustDirty",
+            "type": "item"
+        },
+        {
+            "name": "clump",
+            "type": "item"
+        },
+        {
+            "name": "shard",
+            "type": "item"
+        },
+        {
+            "name": "crystal",
+            "type": "item"
+        },
+        {
+            "name": "slurryClean",
+            "type": "gas",
+            "properties": {
+                "icon_name": "mekanism:blocks/liquid/liquidcleanore",
+                "visible": false
+            },
+            "skip": true
+        },
+        {
+            "name": "slurry",
+            "type": "gas",
+            "properties": {
+                "icon_name": "mekanism:blocks/liquid/liquidore",
+                "visible": false
+            },
+            "skip": true
+        }
+    ]
+]
+```
+</p></details>
 
 ## Molten
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
-Module Name: molten
+Module Name: molten  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "molten",
+        "type": "fluid",
+        "ore_types": ["ingot", "ingot_oreless"]
+    }
+]
+```
+</p></details>
 
 ## Nugget
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: nugget  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "nugget",
+        "type": "item",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"]
+    }
+]
+```
+</p></details>
 
 ## Ore Chunks
 Added By: JAOPCAOreChunks  
 Versions: 1.10.2, 1.12.2  
 Module Name: orechunks  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "oreChunk",
+        "type": "item"
+    }
+]
+```
+</p></details>
 
 ## Plate
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: plate  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "plate",
+        "type": "item",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"]
+    }
+]
+```
+</p></details>
 
 ## Powered Thingies
 Added By: JAOPCA  
 Versions: 1.12.2  
 Module Name: poweredthingies  
 Module Dependencies: Dust  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    [
+        {
+            "name": "teslaLump",
+            "type": "item",
+            "ore_types": ["ingot", "gem"]
+        },
+        {
+            "name": "augmentedLump",
+            "type": "item",
+            "ore_types": ["ingot", "gem"]
+        }
+    ]
+]
+```
+</p></details>
 
 ## Railcraft
 Added By: JAOPCA  
@@ -579,17 +707,140 @@ Module Dependencies: IndustrialCraft
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: skyresources  
+Item Entries (1.10.2):
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "shardCrystal",
+        "type": "item"
+    },
+    {
+        "name": "dirtyCrystalFluid",
+        "type": "fluid",
+        "properties": {
+            "_comment0": "Note that this property is not read by JAOPCACustom",
+            "block_class": "thelm.jaopca.modules.ModuleSkyResources$BlockDirtyCrystalFluidBase"
+        }
+    },
+    {
+        "name": "crystalFluid",
+        "type": "fluid",
+        "properties": {
+            "_comment0": "Note that this property is not read by JAOPCACustom",
+            "block_class": "thelm.jaopca.modules.ModuleSkyResources$BlockCrystalFluidBase"
+        }
+    },
+    {
+        "name": "moltenCrystalFluid",
+        "type": "fluid",
+        "properties": {
+            "material": "lava",
+            "_comment0": "Note that this property is not read by JAOPCACustom",
+            "block_class": "thelm.jaopca.modules.ModuleSkyResources$BlockMoltenCrystalFluidBase"
+        }
+    },
+    {
+        "name": "dirtyGem",
+        "type": "item",
+        "ore_types": ["gem"]
+    }
+]
+```
+</p></details>
+
+　  
+Item Entries (1.11.2):
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "shardCrystal",
+        "type": "item"
+    },
+    {
+        "name": "crystalFluid",
+        "type": "fluid",
+        "properties": {
+            "_comment0": "Note that this property is not read by JAOPCACustom",
+            "block_class": "thelm.jaopca.modules.ModuleSkyResources$BlockCrystalFluidBase"
+        }
+    },
+    {
+        "name": "moltenCrystalFluid",
+        "type": "fluid",
+        "properties": {
+            "material": "lava",
+            "_comment0": "Note that this property is not read by JAOPCACustom",
+            "block_class": "thelm.jaopca.modules.ModuleSkyResources$BlockMoltenCrystalFluidBase"
+        }
+    },
+    {
+        "name": "dirtyGem",
+        "type": "item",
+        "ore_types": ["gem"]
+    }
+]
+```
+</p></details>
+
+　  
+Item Entries (1.12.2):
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "dustAlch",
+        "type": "item"
+    },
+    {
+        "name": "dirtyGem",
+        "type": "item",
+        "ore_types": ["gem"]
+    }
+]
+```
+</p></details>
 
 ## Stick
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: stick  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "stick",
+        "type": "item",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"]
+    }
+]
+```
+</p></details>
 
 ## Tech Reborn
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: techreborn  
 Module Dependencies: Dust  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "dustSmall",
+        "type": "item",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless", "dust"]
+    }
+]
+```
+</p></details>
 
 ## Thermal Expansion
 Added By: JAOPCA  
@@ -601,6 +852,39 @@ Module Dependencies: Dust
 Added By: JAOPCAAdditions  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: thermalfoundation  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "hardenedGlass",
+        "type": "block",
+        "ore_types": ["ingot", "ingot_oreless"],
+        "properties": {
+            "hardness": {
+                "function": "constant",
+                "value": 3
+            },
+            "resistance": {
+                "function": "constant",
+                "value": 200
+            },
+            "light_opacity": {
+                "function": "constant",
+                "value": 0
+            },
+            "material": "glass",
+            "sound_type": "glass",
+            "full": false,
+            "opaque": false,
+            "_comment0": "Note that this property is not read by JAOPCACustom",
+            "block_class": "thelm.jaopca.additions.modules.ModuleThermalFoundation$BlockHardenedGlassBase"
+        }
+    }
+]
+```
+</p></details>
 
 ## Tinker's Construct
 Added By: JAOPCA  
@@ -612,3 +896,37 @@ Module Dependencies: Molten
 Added By: JAOPCAAdditions  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: wall  
+Module Dependencies: Block  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "fence",
+        "type": "block",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"],
+        "properties": {
+            "hardness": {
+                "function": "constant",
+                "value": 5
+            },
+            "resistance": {
+                "function": "constant",
+                "value": 3.333
+            },
+            "light_opacity": {
+                "function": "constant",
+                "value": 0
+            },
+            "material": "iron",
+            "sound_type": "metal",
+            "full": false,
+            "opaque": false,
+            "_comment0": "Note that this property is not read by JAOPCACustom",
+            "block_class": "thelm.jaopca.additions.modules.ModuleWall$BlockWallBase"
+        }
+    }
+]
+```
+</p></details>
