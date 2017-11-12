@@ -74,7 +74,7 @@ Item Entries:
         "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless", "dust"],
         "properties": {
             "rarity": "uncommon",
-            //Note that this property is not read by JAOPCACustom
+            "_comment0": "Note that this property is not read by JAOPCACustom"
             "item_class": "thelm.jaopca.singularities.ItemSingularityBase"
         }
     }
@@ -424,7 +424,7 @@ Item Entries:
             "sound_type": "metal",
             "full": false,
             "opaque": false,
-            //Note that this property is not read by JAOPCACustom
+            "_comment0": "Note that this property is not read by JAOPCACustom"
             "block_class": "thelm.jaopca.additions.modules.ModuleFence$BlockFenceBase"
         }
     }
@@ -487,7 +487,7 @@ Item Entries:
             "name": "dustTiny",
             "type": "item",
             "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"],
-            "skip": (when TechReborn is loaded)
+            "skip": "(when TechReborn is loaded)"
         }
     ]
 ]
