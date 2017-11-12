@@ -70,7 +70,13 @@ Item Entries:
 [
     {
         "name": "singularity",
-        "type": "item"
+        "type": "item",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless", "dust"],
+        "properties": {
+            "rarity": "uncommon",
+            //Note that this property is not read by JAOPCACustom
+            "item_class": "thelm.jaopca.singularities.ItemSingularityBase"
+        }
     }
 ]
 ```
@@ -87,7 +93,8 @@ Item Entries:
 [
     {
         "name": "block",
-        "type": "block"
+        "type": "block",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless", "dust"]
     }
 ]
 ```
@@ -168,7 +175,8 @@ Item Entries:
 [
     {
         "name": "coin",
-        "type": "item"
+        "type": "item",
+        "ore_types": ["ingot", "ingot_oreless"]
     }
 ]
 ```
@@ -185,7 +193,8 @@ Item Entries:
 [
     {
         "name": "dust",
-        "type": "item"
+        "type": "item",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"],
     }
 ]
 ```
@@ -269,7 +278,7 @@ Item Entries:
             "hardness": {
                 "function": "constant",
                 "value": 0.6
-            }
+            },
             "material": "sand",
             "sound_type": "ground",
             "fallable": true
@@ -282,7 +291,7 @@ Item Entries:
             "hardness": {
                 "function": "constant",
                 "value": 0.6
-            }
+            },
             "material": "sand",
             "sound_type": "snow",
             "fallable": true
@@ -313,7 +322,7 @@ Item Entries:
             "hardness": {
                 "function": "constant",
                 "value": 0.6
-            }
+            },
             "material": "sand",
             "sound_type": "ground",
             "fallable": true
@@ -344,7 +353,7 @@ Item Entries:
             "hardness": {
                 "function": "constant",
                 "value": 0.6
-            }
+            },
             "material": "sand",
             "sound_type": "ground",
             "fallable": true
@@ -375,7 +384,7 @@ Item Entries:
             "hardness": {
                 "function": "constant",
                 "value": 0.6
-            }
+            },
             "material": "sand",
             "sound_type": "ground",
             "fallable": true
@@ -389,6 +398,39 @@ Item Entries:
 Added By: JAOPCAAdditions  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: fence  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "fence",
+        "type": "block",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"],
+        "properties": {
+            "hardness": {
+                "function": "constant",
+                "value": 5
+            },
+            "resistance": {
+                "function": "constant",
+                "value": 10
+            },
+            "light_opacity": {
+                "function": "constant",
+                "value": 0
+            },
+            "material": "iron",
+            "sound_type": "metal",
+            "full": false,
+            "opaque": false,
+            //Note that this property is not read by JAOPCACustom
+            "block_class": "thelm.jaopca.additions.modules.ModuleFence$BlockFenceBase"
+        }
+    }
+]
+```
+</p></details>
 
 ## FuturePack
 Added By: JAOPCA  
@@ -400,6 +442,19 @@ Module Dependencies: Dust
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: gear  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "gear",
+        "type": "item",
+        "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"]
+    }
+]
+```
+</p></details>
 
 ## Immersive Engineering
 Added By: JAOPCA  
@@ -412,6 +467,32 @@ Added By: JAOPCA
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: industrialcraft  
 Module Dependencies: Dust  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    [
+        {
+            "name": "crushed",
+            "type": "item"
+        },
+        {
+            "name": "purified",
+            "type": "item"
+        }
+    ],
+    [
+        {
+            "name": "dustTiny",
+            "type": "item",
+            "ore_types": ["ingot", "ingot_oreless", "gem", "gem_oreless"],
+            "skip": (when TechReborn is loaded)
+        }
+    ]
+]
+```
+</p></details>
 
 ## Magneticraft
 Added By: JAOPCA  
