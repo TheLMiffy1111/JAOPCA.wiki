@@ -4,47 +4,47 @@ Added By: JAOPCA
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: abyssalcraft  
 Item Entries:  
-`[  
     [  
-        {  
-            "name": "crystalFragment",  
-            "type": "item"  
-        },  
-        {  
-            "name": "crystalShard",  
-            "type": "item"  
-        },  
-        {  
-            "name": "crystalAbyss",  
-            "prefix": "crystal",  
-            "type": "item"  
-        },  
-        {  
-            "name": "crystalCluster",  
-            "type": "block",  
-            "properties": {  
-                "hardness": {  
-                    "function": "constant",  
-                    "value": 0.4  
-                },  
-                "resistance": {  
-                    "function": "constant",  
-                    "value": 0.8  
-                },  
-                "light_opacity": {  
-                    "function": "constant",  
-                    "value": 0  
-                },  
-                "sound_type": "glass",  
-                "bounding_box": [0.2, 0, 0, 0, 0.7, 0.8],
-                "harvest_tool": "pickaxe",  
-                "harvest_level": 3,  
-                "full": false,  
-                "opaque": false  
+        [  
+            {  
+                "name": "crystalFragment",  
+                "type": "item"  
+            },  
+            {  
+                "name": "crystalShard",  
+                "type": "item"  
+            },  
+            {  
+                "name": "crystalAbyss",  
+                "prefix": "crystal",  
+                "type": "item"  
+            },  
+            {  
+                "name": "crystalCluster",  
+                "type": "block",  
+                "properties": {  
+                    "hardness": {  
+                        "function": "constant",  
+                        "value": 0.4  
+                    },  
+                    "resistance": {  
+                        "function": "constant",  
+                        "value": 0.8  
+                    },  
+                    "light_opacity": {  
+                        "function": "constant",  
+                        "value": 0  
+                    },  
+                    "sound_type": "glass",  
+                    "bounding_box": [0.2, 0, 0, 0, 0.7, 0.8],
+                    "harvest_tool": "pickaxe",  
+                    "harvest_level": 3,  
+                    "full": false,  
+                    "opaque": false  
+                }  
             }  
-        }  
-    ]  
-]`
+        ]  
+    ]
 ## Applied Energistics
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
