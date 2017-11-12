@@ -1,4 +1,4 @@
-Note: Blacklists are omitted.  
+Blacklists are omitted.  
 ## AbyssalCraft
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
@@ -8,11 +8,13 @@ Module Name: abyssalcraft
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: appliedenergistics  
+Module Dependencies: Dust  
 
 ## Avaritia
 Added By: JAOPCASingularities  
 Versions: 1.10.2, 1.11.2  
 Module Name: avaritia  
+Module Dependencies: Block  
 
 ## Block
 Added By: JAOPCA  
@@ -43,11 +45,13 @@ Module Name: dust
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: embers  
+Module Dependencies: Molten  
 
 ## Ender IO
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: enderio  
+Module Dependencies: Dust  
 
 ## Ex Nihilo Adscensio
 Added By: JAOPCA  
@@ -68,16 +72,19 @@ Module Name: exnihiloomnia
 Added By: JAOPCA  
 Versions: 1.10.2  
 Module Name: exnihiloomniaender  
+Module Dependencies: Ex Nihilo Omnia (Main)  
 
 ## Ex Nihilo Omnia (Nether)
 Added By: JAOPCA  
 Versions: 1.10.2  
 Module Name: exnihiloomnianether  
+Module Dependencies: Ex Nihilo Omnia (Main)  
 
 ## Ex Nihilo Omnia (Overworld)
 Added By: JAOPCA  
 Versions: 1.10.2  
 Module Name: exnihiloomniaoverworld  
+Module Dependencies: Ex Nihilo Omnia (Main)  
 
 ## Fence
 Added By: JAOPCAAdditions  
@@ -88,6 +95,7 @@ Module Name: fence
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: futurepack  
+Module Dependencies: Dust  
 
 ## Gear
 Added By: JAOPCA  
@@ -98,11 +106,13 @@ Module Name: gear
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: immersiveengineering  
+Module Dependencies: Dust  
 
 ## IndustrialCraft
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: industrialcraft  
+Module Dependencies: Dust  
 
 ## Magneticraft
 Added By: JAOPCA  
@@ -113,6 +123,7 @@ Module Name: magneticraft
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: mekanism  
+Module Dependencies: Dust  
 
 ## Molten
 Added By: JAOPCA  
@@ -138,11 +149,13 @@ Module Name: plate
 Added By: JAOPCA  
 Versions: 1.12.2  
 Module Name: poweredthingies  
+Module Dependencies: Dust  
 
 ## Railcraft
 Added By: JAOPCA  
 Versions: 1.10.2  
 Module Name: railcraft  
+Module Dependencies: IndustrialCraft  
 
 ## Sky Resources
 Added By: JAOPCA  
@@ -158,11 +171,13 @@ Module Name: stick
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: techreborn  
+Module Dependencies: Dust  
 
 ## Thermal Expansion
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: thermalexpansion  
+Module Dependencies: Dust  
 
 ## Thermal Foundation
 Added By: JAOPCAAdditions  
@@ -173,6 +188,7 @@ Module Name: thermalfoundation
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: tinkersconstruct  
+Module Dependencies: Molten  
 
 ## Wall
 Added By: JAOPCAAdditions  
