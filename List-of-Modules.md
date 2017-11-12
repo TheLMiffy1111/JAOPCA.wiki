@@ -1,139 +1,139 @@
-# AbyssalCraft
+## AbyssalCraft
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Applied Energistics
+## Applied Energistics
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Avaritia
+## Avaritia
 Added By: JAOPCASingularities  
 Versions: 1.10.2, 1.11.2  
 
-# Block
+## Block
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Buildcraft Ore Processing
+## Buildcraft Ore Processing
 Added By: JAOPCA  
 Versions: 1.11.2  
 
-# Coin
+## Coin
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Dust
+## Dust
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Embers
+## Embers
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Ender IO
+## Ender IO
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Ex Nihilo Adscensio
+## Ex Nihilo Adscensio
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2  
 
-# Ex Nihilo Creatio
+## Ex Nihilo Creatio
 Added By: JAOPCA  
 Versions: 1.12.2  
 
-# Ex Nihilo Omnia (Main)
+## Ex Nihilo Omnia (Main)
 Added By: JAOPCA  
 Versions: 1.10.2  
 
-# Ex Nihilo Omnia (Ender)
+## Ex Nihilo Omnia (Ender)
 Added By: JAOPCA  
 Versions: 1.10.2  
 
-# Ex Nihilo Omnia (Nether)
+## Ex Nihilo Omnia (Nether)
 Added By: JAOPCA  
 Versions: 1.10.2  
 
-# Ex Nihilo Omnia (Overworld)
+## Ex Nihilo Omnia (Overworld)
 Added By: JAOPCA  
 Versions: 1.10.2  
 
-# Fence
+## Fence
 Added By: JAOPCAAdditions  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# FuturePack
+## FuturePack
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Gear
+## Gear
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Immersive Engineering
+## Immersive Engineering
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# IndustrialCraft
+## IndustrialCraft
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Magneticraft
+## Magneticraft
 Added By: JAOPCA  
 Versions: 1.10.2, 1.12.2  
 
-# Mekanism
+## Mekanism
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Molten
+## Molten
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Nugget
+## Nugget
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Ore Chunks
+## Ore Chunks
 Added By: JAOPCAOreChunks  
 Versions: 1.10.2, 1.12.2  
 
-# Plate
+## Plate
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Powered Thingies
+## Powered Thingies
 Added By: JAOPCA  
 Versions: 1.12.2  
 
-# Railcraft
+## Railcraft
 Added By: JAOPCA  
 Versions: 1.10.2  
 
-# Sky Resources
+## Sky Resources
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Stick
+## Stick
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Tech Reborn
+## Tech Reborn
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Thermal Expansion
+## Thermal Expansion
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Thermal Foundation
+## Thermal Foundation
 Added By: JAOPCAAdditions  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Tinker's Construct
+## Tinker's Construct
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 
-# Wall
+## Wall
 Added By: JAOPCAAdditions  
 Versions: 1.10.2, 1.11.2, 1.12.2  
