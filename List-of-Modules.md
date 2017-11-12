@@ -44,7 +44,8 @@ Item Entries:
                 "harvest_level": 3,
                 "full": false,
                 "opaque": false
-            }
+            },
+            "skip": true
         }
     ]
 ]
@@ -62,31 +63,133 @@ Added By: JAOPCASingularities
 Versions: 1.10.2, 1.11.2  
 Module Name: avaritia  
 Module Dependencies: Block  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "singularity",
+        "type": "item"
+    }
+]
+```
+</p></details>
 
 ## Block
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: block  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "block",
+        "type": "block"
+    }
+]
+```
+</p></details>
 
 ## Buildcraft Ore Processing
 Added By: JAOPCA  
 Versions: 1.11.2  
 Module Name: buildcraftoreprocessing  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    [
+        {
+            "name": "searingMolten",
+            "type": "fluid",
+            "properties": {
+                "temperature": {
+                    "function": "constant",
+                    "value": 1300
+                },
+                "fill_sound": "minecraft:item.bucket.fill_lava",
+                "empty_sound": "minecraft:item.bucket.empty_lava",
+                "material": "lava"
+            }
+        },
+        {
+            "name": "hotMolten",
+            "type": "fluid",
+            "properties": {
+                "temperature": {
+                    "function": "constant",
+                    "value": 800
+                },
+                "fill_sound": "minecraft:item.bucket.fill_lava",
+                "empty_sound": "minecraft:item.bucket.empty_lava",
+                "material": "lava"
+            }
+        },
+        {
+            "name": "coolMolten",
+            "type": "fluid",
+            "properties": {
+                "fill_sound": "minecraft:item.bucket.fill_lava",
+                "empty_sound": "minecraft:item.bucket.empty_lava",
+                "material": "lava"
+            }
+        }
+    ]
+]
+```
+</p></details>
 
 ## Custom
 Added By: JAOPCACustom  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: custom  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    //custom
+]
+```
+</p></details>
 
 ## Coin
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: coin  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "coin",
+        "type": "item"
+    }
+]
+```
+</p></details>
 
 ## Dust
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: dust  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "dust",
+        "type": "item"
+    }
+]
+```
+</p></details>
 
 ## Embers
 Added By: JAOPCA  
@@ -104,34 +207,183 @@ Module Dependencies: Dust
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2  
 Module Name: exnihiloadscensio  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "piece",
+        "type": "item"
+    },
+    {
+        "name": "hunk",
+        "type": "item"
+    }
+]
+```
+</p></details>
 
 ## Ex Nihilo Creatio
 Added By: JAOPCA  
 Versions: 1.12.2  
 Module Name: exnihilocreatio  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "piece",
+        "type": "item"
+    },
+    {
+        "name": "hunk",
+        "type": "item"
+    }
+]
+```
+</p></details>
 
 ## Ex Nihilo Omnia (Main)
 Added By: JAOPCA  
 Versions: 1.10.2  
 Module Name: exnihiloomnia  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "oreCrushed",
+        "type": "item"
+    },
+    {
+        "name": "orePowdered",
+        "type": "item"
+    },
+    {
+        "name": "oreSand",
+        "type": "block",
+        "properties": {
+            "hardness": {
+                "function": "constant",
+                "value": 0.6
+            }
+            "material": "sand",
+            "sound_type": "ground",
+            "fallable": true
+        }
+    },
+    {
+        "name": "oreFine",
+        "type": "block",
+        "properties": {
+            "hardness": {
+                "function": "constant",
+                "value": 0.6
+            }
+            "material": "sand",
+            "sound_type": "snow",
+            "fallable": true
+        }
+    }
+]
+```
+</p></details>
 
 ## Ex Nihilo Omnia (Ender)
 Added By: JAOPCA  
 Versions: 1.10.2  
 Module Name: exnihiloomniaender  
 Module Dependencies: Ex Nihilo Omnia (Main)  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "oreEnderBroken",
+        "type": "item"
+    },
+    {
+        "name": "oreEnderGravel",
+        "type": "block",
+        "properties": {
+            "hardness": {
+                "function": "constant",
+                "value": 0.6
+            }
+            "material": "sand",
+            "sound_type": "ground",
+            "fallable": true
+        }
+    }
+]
+```
+</p></details>
 
 ## Ex Nihilo Omnia (Nether)
 Added By: JAOPCA  
 Versions: 1.10.2  
 Module Name: exnihiloomnianether  
 Module Dependencies: Ex Nihilo Omnia (Main)  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "oreNetherBroken",
+        "type": "item"
+    },
+    {
+        "name": "oreNetherGravel",
+        "type": "block",
+        "properties": {
+            "hardness": {
+                "function": "constant",
+                "value": 0.6
+            }
+            "material": "sand",
+            "sound_type": "ground",
+            "fallable": true
+        }
+    }
+]
+```
+</p></details>
 
 ## Ex Nihilo Omnia (Overworld)
 Added By: JAOPCA  
 Versions: 1.10.2  
 Module Name: exnihiloomniaoverworld  
 Module Dependencies: Ex Nihilo Omnia (Main)  
+Item Entries:
+<details><summary>Click to expand</summary><p>
+
+```json
+[
+    {
+        "name": "oreBroken",
+        "type": "item"
+    },
+    {
+        "name": "oreGravel",
+        "type": "block",
+        "properties": {
+            "hardness": {
+                "function": "constant",
+                "value": 0.6
+            }
+            "material": "sand",
+            "sound_type": "ground",
+            "fallable": true
+        }
+    }
+]
+```
+</p></details>
 
 ## Fence
 Added By: JAOPCAAdditions  
