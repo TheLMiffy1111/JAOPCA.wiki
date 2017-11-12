@@ -3,9 +3,12 @@ The following list is a full list of modules known to JAOPCA. Each entry include
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
 Module Name: abyssalcraft  
-Item Entries:
-`{
-}`
+Item Entries:  
+`[
+    {
+        "name": "crystalFragment"
+    }
+]`
 
 ## Applied Energistics
 Added By: JAOPCA  
