@@ -52,6 +52,12 @@ Item Entries:
 ```
 </p></details>
 
+## Advanced Rocketry
+Added By: JAOPCA  
+Versions: 1.10.2, 1.11.2, 1.12.2  
+Module Name: advancedrocketry  
+Module Dependencies: Dust  
+
 ## Applied Energistics
 Added By: JAOPCA  
 Versions: 1.10.2, 1.11.2, 1.12.2  
@@ -115,7 +121,7 @@ Item Entries:
 
 ## Buildcraft Ore Processing
 Added By: JAOPCA  
-Versions: 1.11.2  
+Versions: 1.11.2, 1.12.2  
 Module Name: buildcraftoreprocessing  
 Item Entries:
 <details><summary>Click to expand</summary><p>
